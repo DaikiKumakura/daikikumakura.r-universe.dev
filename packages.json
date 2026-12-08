@@ -35,5 +35,9 @@
   {
     "package": "geneticValidity",
     "url": "https://github.com/DaikiKumakura/geneticValidity"
+  },
+  {
+    "package": "miRSpec",
+    "url": "https://github.com/DaikiKumakura/miRSpec"
   }
 ]
