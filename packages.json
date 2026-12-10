@@ -39,5 +39,9 @@
   {
     "package": "miRSpec",
     "url": "https://github.com/DaikiKumakura/miRSpec"
+  },
+  {
+    "package": "pkpdspace",
+    "url": "https://github.com/DaikiKumakura/pkpdspace"
   }
 ]
